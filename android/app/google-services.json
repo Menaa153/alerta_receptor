@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1062783462977",
+    "project_id": "enviar-alertas",
+    "storage_bucket": "enviar-alertas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062783462977:android:b618dc5c6b8d36ed9a20c0",
+        "android_client_info": {
+          "package_name": "com.example.alerta_emisor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRlJVbsqLJgcfUqWM-EBnYdBeNjhhoojU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062783462977:android:bf0dcbbfdbb0a4d39a20c0",
+        "android_client_info": {
+          "package_name": "com.example.alerta_receptor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRlJVbsqLJgcfUqWM-EBnYdBeNjhhoojU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
